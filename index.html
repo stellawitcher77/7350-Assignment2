@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merry Christmas Sakamoto Ryūichi - Sakamoto Ryūichi Gallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="templatemo-604-christmas-piano.css">
+<!--
+
+TemplateMo 604 Christmas Piano
+
+https://templatemo.com/tm-604-christmas-piano
+
+-->
+</head>
+<body>
+    <!-- Snowflakes -->
+    <div class="snowflakes" id="snowflakes"></div>
+
+    <!-- Header -->
+    <header>
+        <!-- Logo Row -->
+        <div class="header-logo-row">
+            <a href="#hero" class="logo">
+                <span class="logo-icon">🎄</span>
+                Sakamoto Ryūichi
+            </a>
+        </div>
+        <!-- Navigation Row -->
+        <div class="header-nav-row">
+            <div class="nav-container">
+                <div class="nav-decor">
+                    <span class="ornament">🔔</span>
+                    <span>•</span>
+                    <span class="ornament">🎁</span>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#songs">Songs</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-decor">
+                    <span class="ornament">🎁</span>
+                    <span>•</span>
+                    <span class="ornament">🔔</span>
+                </div>
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <span class="hero-badge">✨ 1952-2023</span>
+            <h1>Merry Christmas Sakamoto</h1>
+            <p class="hero-subtitle">Experience the magic of Christmas through beautiful piano melodies. Play, listen, and say merry Christmas to dear Lawrence.</p>
+        </div>
+
+        <!-- Mini Piano Player -->
+        <div class="mini-player">
+            <div class="player-header">
+                <div class="song-info">
+                    <div class="now-playing">Now Playing</div>
+                    <div class="song-title" id="currentSongTitle">Merry Christmas Mr.Lawrence</div>
+                </div>
+                <div class="player-controls">
+                    <button class="control-btn nav-btn" id="prevBtn">◀</button>
+                    <button class="control-btn play-btn" id="playBtn">▶</button>
+                    <button class="control-btn nav-btn" id="nextBtn">▶</button>
+                </div>
+            </div>
+
+            <div class="song-selector">
+                <button class="song-tab active" data-song="0">Merry Christmas Mr.Lawrence</button>
+                <button class="song-tab" data-song="1">Germination</button>
+                <button class="song-tab" data-song="2">The Seed</button>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="time-display">
+                    <span id="currentTime">0:00</span>
+                    <span id="totalTime">0:00</span>
+                </div>
+            </div>
+
+            <div class="mini-piano-container">
+                <div class="mini-piano" id="miniPiano"></div>
+            </div>
+
+            <div class="player-controls-row">
+                <div class="control-group">
+                    <span class="control-label">Speed</span>
+                    <input type="range" class="control-slider" id="speedSlider" min="0.5" max="2" step="0.1" value="1">
+                    <span class="control-value" id="speedValue">1.0x</span>
+                </div>
+                <div class="control-group">
+                    <span class="control-label">Volume</span>
+                    <input type="range" class="control-slider" id="volumeSlider" min="0" max="1" step="0.1" value="0.7">
+                    <span class="control-value" id="volumeValue">70%</span>
+                </div>
+                <div class="repeat-toggle" id="repeatToggle">
+                    <span class="repeat-icon">🔁</span>
+                    <div class="toggle-switch" id="repeatSwitch"></div>
+                </div>
+            </div>
+
+            <div class="keyboard-hint">
+                🎹 Play with keyboard: Z-M (lower) • Q-U (upper) • Space (play/pause)
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-header">
+            <span class="section-badge">About</span>
+            <h2>Merry Christmas Mr.Lawrence</h2>
+            <p class="section-desc">Bringing holiday cheer through the timeless melody of piano</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-media">
+                <img src="images/02sakamoto1-bchv-master1050.jpg" alt="Christmas Piano">
+                <a href="https://cn.nytimes.com/obits/20230403/ryuichi-sakamoto-dead/dual/" target="_blank" rel="noopener" class="youtube-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/>
+                    </svg>
+                    Read on NYTimes for more
+                </a>
+            </div>
+            <div class="about-content">
+                <h3>A "Pole Reversal" Christmas Experience</h3>
+                <p>Ryuichi Sakamoto initially regarded "Merry Christmas Mr. Lawrence" as a "curse" that eclipsed his diverse artistry. Yet facing mortality, he transformed its meaning. While battling cancer, he played it for hospitalized children, rediscovering its healing essence. </p>
+                <p>In his 2022 farewell concert, skeletal fingers traced a stripped-down rendition—transmuting wartime anguish into a tender elegy for life itself. The melody, once a burden, became his final offering: no longer a cultural artifact, but a raw, universal hymn of human fragility. This was his ultimate reconciliation with the haunting composition.</p>
+                <p class="about-credits">Sakamoto transformed his "curse" into a final hymn—reclaiming peace from wartime anguish through dying hands.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">Songs</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Movies</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Awards</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Songs Section -->
+    <section id="songs">
+        <div class="section-header">
+            <span class="section-badge">Library</span>
+            <h2>Sakamoto Classics</h2>
+            <p class="section-desc">Not only Christmas and Lawrence, but also the timeless melodies of the legendary composer</p>
+        </div>
+        <div class="songs-grid">
+            <a href="https://www.youtube.com/watch?v=NZmsdFzOSDA&list=RDNZmsdFzOSDA&start_radio=1" target="_blank" rel="noopener" class="song-card">
+                <div class="song-card-icon">🎬</div>
+                <div class="song-card-info">
+                    <div class="song-card-title">The Last Emperor</div>
+                    <div class="song-card-meta">Ryuichi Sakamoto • Film Score</div>
+                </div>
+                <div class="song-card-duration">↗</div>
+            </a>
+            <a href="https://www.youtube.com/watch?v=osKlsIIaxIU&list=RDNZmsdFzOSDA&index=25" target="_blank" rel="noopener" class="song-card">
+                <div class="song-card-icon">🎹</div>
+                <div class="song-card-info">
+                    <div class="song-card-title">Opus</div>
+                    <div class="song-card-meta">Ryuichi Sakamoto • Solo Piano</div>
+                </div>
+                <div class="song-card-duration">↗</div>
+            </a>
+            <a href="https://www.youtube.com/watch?v=vppKHuw5N1U&list=PLt-rCeGDshZGZU2oOukGuuMAu-OXg6Ch7" target="_blank" rel="noopener" class="song-card">
+                <div class="song-card-icon">🔔</div>
+                <div class="song-card-info">
+                    <div class="song-card-title">Andata</div>
+                    <div class="song-card-meta">Traditional • Carol</div>
+                </div>
+                <div class="song-card-duration">↗</div>
+            </a>
+            <a href="https://www.youtube.com/watch?v=n6OqLXvri3M&list=RDn6OqLXvri3M&start_radio=1" target="_blank" rel="noopener" class="song-card">
+                <div class="song-card-icon">🕯️</div>
+                <div class="song-card-info">
+                    <div class="song-card-title">Solari</div>
+                    <div class="song-card-meta">Traditional • Hymn</div>
+                </div>
+                <div class="song-card-duration">↗</div>
+            </a>
+            <a href="https://www.youtube.com/watch?v=0Wdblp8g61s&list=RD0Wdblp8g61s&start_radio=1" target="_blank" rel="noopener" class="song-card">
+                <div class="song-card-icon">❄️</div>
+                <div class="song-card-info">
+                    <div class="song-card-title">Rain</div>
+                    <div class="song-card-meta">Bing Crosby • Holiday Standard</div>
+                </div>
+                <div class="song-card-duration">↗</div>
+            </a>
+            <a href="https://www.youtube.com/watch?v=btyhpyJTyXg&list=RDgSuHD4jzNJ0&index=5" target="_blank" rel="noopener" class="song-card">
+                <div class="song-card-icon">🎄</div>
+                <div class="song-card-info">
+                    <div class="song-card-title">Energy Flow</div>
+                    <div class="song-card-meta">Traditional • German Carol</div>
+                </div>
+                <div class="song-card-duration">↗</div>
+            </a>
+            <a href="https://www.youtube.com/watch?v=IKz0NNemy8M&list=RDIKz0NNemy8M&start_radio=1" target="_blank" rel="noopener" class="song-card">
+                <div class="song-card-icon">💝</div>
+                <div class="song-card-info">
+                    <div class="song-card-title">Thousand Knives</div>
+                    <div class="song-card-meta">Mariah Carey • Pop</div>
+                </div>
+                <div class="song-card-duration">↗</div>
+            </a>
+            <a href="https://www.youtube.com/watch?v=zFADf3CW8zI&list=RDzFADf3CW8zI&start_radio=1" target="_blank" rel="noopener" class="song-card">
+                <div class="song-card-icon">☃️</div>
+                <div class="song-card-info">
+                    <div class="song-card-title">Technopolis(With YMO)</div>
+                    <div class="song-card-meta">Dean Martin • Jazz Standard</div>
+                </div>
+                <div class="song-card-duration">↗</div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="section-header">
+            <span class="section-badge">Memories</span>
+            <h2>Memorial Gallery</h2>
+            <p class="section-desc">Go through the life and legacy of our loved artist</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item" data-index="0" data-year="1978" data-desc="Early portrait of the composer's emerging voice.">
+                <img src="images/1978.jpg" alt="Sakamoto 1978">
+                <div class="gallery-year">1978</div>
+                <div class="gallery-icon">+</div>
+            </div>
+            <div class="gallery-item gallery-item--featured" data-index="1" data-year="1983" data-desc="Signature era that introduced a global audience.">
+                <img src="images/1983.jpg" alt="Sakamoto 1983">
+                <div class="gallery-year">1983</div>
+                <div class="gallery-icon">+</div>
+            </div>
+            <div class="gallery-item" data-index="2" data-year="1987" data-desc="Refined sound and cinematic sensibility in focus.">
+                <img src="images/1987.jpg" alt="Sakamoto 1987">
+                <div class="gallery-year">1987</div>
+                <div class="gallery-icon">+</div>
+            </div>
+            <div class="gallery-item" data-index="3" data-year="1992" data-desc="Collaborations and film work shaping a broader palette.">
+                <img src="images/1992.jpg" alt="Sakamoto 1992">
+                <div class="gallery-year">1992</div>
+                <div class="gallery-icon">+</div>
+            </div>
+            <div class="gallery-item gallery-item--featured" data-index="4" data-year="2011" data-desc="Reflective period blending piano with electronic textures.">
+                <img src="images/2011.jpeg" alt="Sakamoto 2011">
+                <div class="gallery-year">2011</div>
+                <div class="gallery-icon">+</div>
+            </div>
+            <div class="gallery-item" data-index="5" data-year="2017" data-desc="Late-career experimentation with space and minimalism.">
+                <img src="images/2017.jpg" alt="Sakamoto 2017">
+                <div class="gallery-year">2017</div>
+                <div class="gallery-icon">+</div>
+            </div>
+            <div class="gallery-item" data-index="6" data-year="2021" data-desc="Intimate, contemplative work at full maturity.">
+                <img src="images/2021.png" alt="Sakamoto 2021">
+                <div class="gallery-year">2021</div>
+                <div class="gallery-icon">+</div>
+            </div>
+            <div class="gallery-item gallery-item--featured" data-index="7" data-year="2022" data-desc="Enduring influence and legacy distilled in one frame.">
+                <img src="images/2022.png" alt="Sakamoto 2022">
+                <div class="gallery-year">2022</div>
+                <div class="gallery-icon">+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose">×</button>
+            <button class="lightbox-nav lightbox-prev" id="lightboxPrev">◀</button>
+            <img src="" alt="Gallery Image" id="lightboxImg">
+            <div class="lightbox-caption">
+                <div class="lightbox-year" id="lightboxYear">Year</div>
+                <p class="lightbox-desc" id="lightboxDesc">Description</p>
+            </div>
+            <button class="lightbox-nav lightbox-next" id="lightboxNext">▶</button>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-header">
+            <span class="section-badge">Connect</span>
+            <h2>Stay in Touch</h2>
+            <p class="section-desc">Get updates on new songs and features</p>
+        </div>
+        <div class="contact-container">
+            <!-- Contact Info Column -->
+            <div class="contact-info">
+                <h3>Quick Contact</h3>
+                <div class="contact-item">
+                    <div class="contact-item-icon">📍</div>
+                    <div class="contact-item-content">
+                        <h4>Location</h4>
+                        <p><a href="https://www.google.com/maps/place/New+York,+NY,+USA" target="_blank" rel="noopener">24 WaterLoo Road<br>Kowloon, Hong Kong</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-item-icon">📧</div>
+                    <div class="contact-item-content">
+                        <h4>Email</h4>
+                        <p><a href="mailto:25405470@life.hkbu.edu.hk">25405470@life.hkbu.edu.hk</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-item-icon">📞</div>
+                    <div class="contact-item-content">
+                        <h4>Phone</h4>
+                        <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-item-icon">🕐</div>
+                    <div class="contact-item-content">
+                        <h4>Hours</h4>
+                        <p>24/7 Online Access<br>Support: Mon-Fri 9am-5pm</p>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387193.305935303!2d-74.25986548248684!3d40.69714941932609!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1638561234567!5m2!1sen!2s" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <!-- Contact Form Column -->
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message (Optional)</label>
+                    <textarea id="message" name="message" placeholder="Any song requests or feedback?"></textarea>
+                </div>
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-submit">Submit</button>
+                    <button type="reset" class="btn btn-clear">Clear</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">🎄 Christmas Piano</div>
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#songs">Songs</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright © 2025 Christmas Piano. Developed by <a rel="nofollow" href="https://templatemo.com" target="_blank">TemplateMo</a></p>
+        </div>
+    </footer>
+<script src="templatemo-604-piano-scripts.js"></script>
+</body>
+</html>
